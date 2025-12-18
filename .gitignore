@@ -165,3 +165,16 @@ dist
 .env*
 !.env.example
 .wrangler/
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment / secrets
+.env
+
+# Wrangler local state
+.wrangler/
+
